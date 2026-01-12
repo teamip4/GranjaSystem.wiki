@@ -28,3 +28,15 @@
     * Vacinação: Relatório de vacinas aplicadas e custos.
     * Alimentação: Relatório de compras de ração e consumo.
 * **RF17 - Relatório de Vendas:** Consolidação de vendas de ovos e total arrecadado.
+
+
+## Requisitos Não Funcionais (RNF)
+
+| ID | Categoria | Descrição |
+| :--- | :--- | :--- |
+| **RNF01** | Segurança | Bloqueio de conta por 15 minutos após 3 tentativas falhas de login. |
+| **RNF02** | Segurança | Criptografia de senhas utilizando BCrypt (cost factor ≥ 10). |
+| **RNF03** | Segurança | Controle de sessão stateless via JSON Web Token (JWT). |
+| **RNF04** | Desempenho | Geração de relatórios de produtividade em no máximo 5 segundos. |
+| **RNF05** | Usabilidade | Interface mobile-first acessível em menos de 3 cliques para registros diários. |
+| **RNF06** | Confiabilidade | Integridade dos dados por 5 anos e backups com recuperação em até 4h. |
