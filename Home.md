@@ -20,3 +20,15 @@ O sistema fornece inteligência de dados para o produtor, com alertas automátic
 * **Controle Sanitário:** Monitorar taxas de mortalidade e registrar vacinações, emitindo alertas em caso de mortalidade em larga escala.
 * **Rotatividade de Lotes:** Gerenciar a rotatividade de lotes, alertando o momento ideal de alojamento (ex: a cada 26 semanas).
 * **Gestão Financeira:** Relatórios detalhados de gastos com insumos (ração/vacinas) versus lucro com venda de ovos.
+
+
+## Equipe de Desenvolvimento
+
+| Matrícula | Nome |
+| :--- | :--- |
+| 540134 | Anna Iwiny Alves Andrade |
+| 552581 | Antonio Higor Rodrigues dos Santos |
+| 556297 | Gabriela Silva Ximenes |
+| 557277 | João Ismael Goncalves Ferreira |
+| 557497 | João Paulo Sousa Menezes |
+| 535767 | Wildney Kesney Rodrigues de Sousa |
